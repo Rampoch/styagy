@@ -1,7 +1,7 @@
 // Service worker of the web version of Стяги (scripts/build-web.mjs, ADR-0019).
 // Keeps the game in the phone: the page network-first (a new version arrives when online),
 // the manifest and icons cache-first. Caches of other builds are dropped on activation.
-const CACHE = 'styagy-0.17.5-c174729869';
+const CACHE = 'styagy-0.19.1-799590f5d5';
 const FILES = ["./","manifest.webmanifest","apple-touch-icon.png","icon-192.png","icon-512.png","icon-maskable-512.png"];
 
 self.addEventListener('install', (e) => {
